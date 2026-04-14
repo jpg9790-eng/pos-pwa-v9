@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>POS App</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+
+<body>
+<header>
+  <h2>POS App</h2>
+  <button onclick="resetApp()">Reset</button>
+</header>
+
+<div id="scanner">
+  <div class="scan-frame"></div>
+</div>
+
+<div class="cart-box">
+  <h3>Items</h3>
+  <div id="cart"></div>
+
+  <div id="total"></div>
+</div>
+
+<footer>
+  <button onclick="reviewOrder()">Review Order</button>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h3>Add Product</h3>
+    <input id="mname" placeholder="Product name"/>
+    <input id="mprice" type="number" placeholder="Price"/>
+    <select id="mcat">
+      <option value="food">Food (5%)</option>
+      <option value="electronics">Electronics</option>
+      <option value="other">Other</option>
+    </select>
+    <button onclick="saveNewProduct()">Save Product</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

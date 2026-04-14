@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="review-container">
+  <h2>Checkout</h2>
+
+  <div class="bill" id="bill"></div>
+
+  <h3>Payment</h3>
+  <select id="payment" onchange="showQR()">
+    <option value="cash">Cash</option>
+    <option value="upi">UPI</option>
+    <option value="card">Card</option>
+  </select>
+
+  <div id="qrcode"></div>
+
+  <button onclick="completePayment()">Complete Payment</button>
+  <button onclick="goBack()">⬅ Back</button>
+</div>
+
+<script src="review.js"></script>
+</body>
+</html>
