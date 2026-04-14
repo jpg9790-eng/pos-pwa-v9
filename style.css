@@ -121,7 +121,7 @@ footer button {
 
 /* MODAL */
 .modal {
-  position: fixed;
+  position: center;
   inset: 0;
   display: none;
   justify-content: flex-end;
